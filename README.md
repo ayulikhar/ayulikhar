@@ -1,4 +1,4 @@
-<img src="assets/header.jpg" alt="Ayush Likhar" width="100%" />
+<img src="header.jpg" alt="Ayush Likhar" width="100%" />
 
 <div align="center">
 
