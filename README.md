@@ -1,199 +1,108 @@
+<img src="assets/header.jpg" alt="Ayush Likhar" width="100%" />
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10102B,45:24245A,100:16A085&height=170&section=header&text=AYUSH%20LIKHAR&fontSize=42&fontColor=F8F7FF&fontAlignY=42&desc=ROBOTICS%20%2F%2F%20AI%20%2F%2F%20AUTONOMOUS%20SYSTEMS&descAlignY=72&descSize=13" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2600&pause=900&color=59F3C2&center=true&vCenter=true&width=760&height=55&lines=PLAYER+1%3A+ROBOTICS+ENGINEER;BUILDING+ROBOTS+THAT+THINK+%26+MOVE;SIMULATE.+LEARN.+DEPLOY." alt="Arcade intro" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/INSERT_COIN-TO_EXPLORE-171738?style=for-the-badge&labelColor=171738&color=20C997" />
-<img src="https://img.shields.io/badge/PLAYER-AYULIKHAR-171738?style=for-the-badge&labelColor=171738&color=7B61FF" />
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-171738?style=flat-square&logo=github&logoColor=white)](https://github.com/ayulikhar)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-171738?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ayush-likhar-2a067a273)
-[![Email](https://img.shields.io/badge/SEND_A_SIGNAL-171738?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:ayulikhar@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-ayulikhar-120C06?style=for-the-badge&logo=github&logoColor=F28C28&labelColor=120C06&color=F28C28)](https://github.com/ayulikhar)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Ayush_Likhar-120C06?style=for-the-badge&logo=linkedin&logoColor=F28C28&labelColor=120C06&color=F28C28)](https://www.linkedin.com/in/ayush-likhar-2a067a273)
+[![Email](https://img.shields.io/badge/EMAIL-ayulikhar@gmail.com-120C06?style=for-the-badge&logo=gmail&logoColor=F28C28&labelColor=120C06&color=F28C28)](mailto:ayulikhar@gmail.com)
 
 </div>
 
+<br/>
+
+```
+ PLAYER 1     AYUSH LIKHAR
+ CLASS        Automation & Robotics Engineering, VESIT Mumbai
+ GRADUATION   2027
+ FOCUS        Robot learning / Autonomous navigation / Manipulation / Multi robot coordination
+ SIDE QUEST   Simulation driven robot learning
+ STATUS       Open to research and engineering internships
+```
+
+## PLAYER SELECT
+
+I build robots that sense, decide, and move, and I try to understand why they work before I trust that they do. Most of my projects start as an equation, become a simulation, and then get pushed toward a working system.
+
+My work sits between robot learning and classical control. I like questions where the answer is not obvious in advance: how much structure a learned policy needs, when a simple reactive rule beats a planner, and what breaks first when a method leaves the clean simulator.
+
 ---
 
-<h2 align="center">🕹️ PRESS START</h2>
+## HIGH SCORES: Research
 
-> **Hey, I'm Ayush** — a final-year Automation & Robotics Engineering student at VESIT, Mumbai. I build intelligent systems that sense, reason, learn, and move in the real world.
->
-> My current game world: **robot learning · autonomous navigation · manipulation · multi-robot coordination**. I like taking an idea from equations to simulation, then pushing it toward a working system.
+**Published**
+Cross-species genetic pathways for neurodegenerative diseases. Accepted at *Discover Neuroscience* (Springer Nature), 2026.
 
-| PLAYER PROFILE | |
-|:--|:--|
-| **Class** | Automation & Robotics Engineering |
-| **Base** | Mumbai, India |
-| **Graduation** | 2027 |
-| **Main quests** | Robotics · AI · Autonomous Systems |
-| **Current side quest** | Simulation-driven robot learning |
+**In progress**
+- **Adaptive multi-robot navigation.** Dynamic weighting of Boids inspired behaviors under time and navigation constraints. Manuscript in preparation.
+- **Parkinson's disease.** Computational approaches to early detection and biomarker informed analysis.
+
+**How I work**
+- Start from a question, then build the smallest simulation that can answer it.
+- Change one thing at a time and compare against a baseline.
+- Keep the failed runs. They usually explain more than the successful ones.
 
 ---
 
-<h2 align="center">🎮 SELECT YOUR MISSION</h2>
+## STAGES: Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 `MISSION 01` — [WAREHOUSE SWARM](https://github.com/ayulikhar/Warehouse-Swarm)
-
-**Objective:** Coordinate a team of robots through warehouse-like environments.
-
-- Boids-inspired decentralized coordination
-- Leader–follower formation and platooning
-- LiDAR-based obstacle avoidance
-
-`ROS 2` `Gazebo` `Python` `LiDAR`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 `MISSION 02` — [FRANKA RL](https://github.com/ayulikhar/franka-rl)
-
-**Objective:** Train a Franka Panda to solve object-pushing tasks.
-
-- MuJoCo simulation environment
-- PPO reinforcement learning
-- Cartesian actions with inverse kinematics
-
-`MuJoCo` `PPO` `Gymnasium` `SB3`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🦾 `MISSION 03` — [xARM7 MANIPULATOR](https://github.com/ayulikhar/xarm7-manipulator)
-
-**Objective:** Make manipulation tasks precise and verifiable.
-
-- Button pressing and peg insertion
-- Jacobian-based inverse kinematics
-- Contact sensing and task verification
-
-`MuJoCo` `Jacobian IK` `Motion Planning`
-
-</td>
-<td width="50%" valign="top">
-
-### 📦 `MISSION 04` — [PICK & PLACE](https://github.com/ayulikhar/pick-place-simulation)
-
-**Objective:** Execute physics-grounded manipulation.
-
-- Franka Panda pick-and-place
-- Trajectory generation and gripper control
-- Cube stacking and contact dynamics
-
-`MuJoCo` `Franka Panda` `Control`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 `MISSION 05` — [ROS 2 LiDAR NAVIGATION](https://github.com/ayulikhar/ros2-lidar-obstacle-avoidance)
-
-**Objective:** Navigate from global plans to local decisions.
-
-- Grid-based A* planner
-- Waypoint path following
-- FSM-based reactive obstacle avoidance
-
-`ROS 2 Humble` `A*` `Gazebo` `TurtleBot3`
-
-</td>
-<td width="50%" valign="top">
-
-### 🦿 `MISSION 06` — [MOBILE ROBOT KINEMATICS](https://github.com/ayulikhar/mobile-robot-kinematics-and-trajectory-planning)
-
-**Objective:** Make mobile robots move smoothly and predictably.
-
-- Differential-drive kinematics
-- Cubic and quintic trajectories
-- PTP / continuous trajectory analysis
-
-`MATLAB` `Kinematics` `Trajectory Planning`
-
-</td>
-</tr>
-</table>
+| Stage | Project | What it explores | Stack |
+|:--|:--|:--|:--|
+| 01 | [Warehouse Swarm](https://github.com/ayulikhar/Warehouse-Swarm) | Decentralized coordination of robot teams in warehouse environments, with leader and follower formation, platooning, and LiDAR obstacle avoidance | ROS 2, Gazebo, Python |
+| 02 | [Franka RL](https://github.com/ayulikhar/franka-rl) | Training a Franka Panda to push objects with PPO, using Cartesian actions resolved through inverse kinematics | MuJoCo, PPO, Gymnasium, SB3 |
+| 03 | [xArm7 Manipulator](https://github.com/ayulikhar/xarm7-manipulator) | Button pressing and peg insertion with Jacobian based IK, plus contact sensing to verify that each task actually succeeded | MuJoCo, Jacobian IK |
+| 04 | [Pick and Place](https://github.com/ayulikhar/pick-place-simulation) | Physics grounded pick and place on a Franka Panda, covering trajectory generation, gripper control, and cube stacking | MuJoCo, Control |
+| 05 | [ROS 2 LiDAR Navigation](https://github.com/ayulikhar/ros2-lidar-obstacle-avoidance) | Moving from a global plan to local decisions with a grid A* planner, waypoint following, and FSM based obstacle avoidance | ROS 2 Humble, Gazebo, TurtleBot3 |
+| 06 | [Mobile Robot Kinematics](https://github.com/ayulikhar/mobile-robot-kinematics-and-trajectory-planning) | Differential drive kinematics and trajectory analysis, comparing cubic and quintic profiles across point to point and continuous motion | MATLAB |
 
 <details>
-<summary><b>🧩 BONUS LEVELS — OTHER BUILDS</b></summary>
+<summary><b>BONUS STAGES</b></summary>
 
-- [DocuMind OCR](https://github.com/ayulikhar/documind-ocr-app) — OCR, text processing, summarization and translation
-- [Air Quality Monitor](https://github.com/ayulikhar/AirQuality-MQ-DHT-Monitor) — sensor-based air-quality monitoring with Arduino
-- [CODESYS Ladder Logic](https://github.com/ayulikhar/CODESYS-LADDER-LOGIC) — PLC logic projects and automation exercises
+<br/>
+
+- [DocuMind OCR](https://github.com/ayulikhar/documind-ocr-app): OCR, text processing, summarization, and translation
+- [Air Quality Monitor](https://github.com/ayulikhar/AirQuality-MQ-DHT-Monitor): sensor based air quality monitoring on Arduino
+- [CODESYS Ladder Logic](https://github.com/ayulikhar/CODESYS-LADDER-LOGIC): PLC logic projects and automation exercises
 
 </details>
 
 ---
 
-<h2 align="center">🧪 RESEARCH QUEST LOG</h2>
+## POWER UPS: Toolkit
 
-**📜 Achievement unlocked — Springer Nature publication**
+**Languages and ML**
 
-*Cross-species genetic pathways for neurodegenerative diseases* — accepted at **Discover Neuroscience (2026)**.
+![Python](https://img.shields.io/badge/Python-120C06?style=flat-square&logo=python&logoColor=F28C28)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-120C06?style=flat-square&logo=cplusplus&logoColor=F28C28)
+![PyTorch](https://img.shields.io/badge/PyTorch-120C06?style=flat-square&logo=pytorch&logoColor=F28C28)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-120C06?style=flat-square&logo=scikitlearn&logoColor=F28C28)
+![NumPy](https://img.shields.io/badge/NumPy-120C06?style=flat-square&logo=numpy&logoColor=F28C28)
+![Pandas](https://img.shields.io/badge/Pandas-120C06?style=flat-square&logo=pandas&logoColor=F28C28)
 
-**🛠️ Active quests**
+**Robotics and simulation**
 
-- **Adaptive multi-robot navigation:** exploring dynamic weighting for Boids-inspired behaviors under time and navigation constraints. Manuscript in preparation.
-- **Parkinson's disease research:** investigating computational approaches to early detection and biomarker-informed analysis.
+![ROS 2](https://img.shields.io/badge/ROS_2-120C06?style=flat-square&logo=ros&logoColor=F28C28)
+![Gazebo](https://img.shields.io/badge/Gazebo-120C06?style=flat-square&logo=robotframework&logoColor=F28C28)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-120C06?style=flat-square&logo=google&logoColor=F28C28)
+![MATLAB](https://img.shields.io/badge/MATLAB-120C06?style=flat-square&logo=mathworks&logoColor=F28C28)
 
----
+**Hardware and tools**
 
-<h2 align="center">🧰 INVENTORY / EQUIPPED SKILLS</h2>
-
-<div align="center">
-
-**LANGUAGES & AI**
-
-<img src="https://img.shields.io/badge/Python-202044?style=for-the-badge&logo=python&logoColor=FFD43B" />
-<img src="https://img.shields.io/badge/C%20%2F%20C++-202044?style=for-the-badge&logo=cplusplus&logoColor=9AD0F5" />
-<img src="https://img.shields.io/badge/PyTorch-202044?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/scikit--learn-202044?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/NumPy-202044?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
-<img src="https://img.shields.io/badge/Pandas-202044?style=for-the-badge&logo=pandas&logoColor=E8D9FF" />
-
-**ROBOTICS & SIMULATION**
-
-<img src="https://img.shields.io/badge/ROS_2-202044?style=for-the-badge&logo=ros&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Gazebo-202044?style=for-the-badge&logo=robotframework&logoColor=59F3C2" />
-<img src="https://img.shields.io/badge/MuJoCo-202044?style=for-the-badge&logo=google&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/MATLAB-202044?style=for-the-badge&logo=mathworks&logoColor=FF8C42" />
-
-**HARDWARE & DEV TOOLS**
-
-<img src="https://img.shields.io/badge/Arduino-202044?style=for-the-badge&logo=arduino&logoColor=00C853" />
-<img src="https://img.shields.io/badge/ESP32-202044?style=for-the-badge&logo=espressif&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-202044?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A" />
-<img src="https://img.shields.io/badge/Linux-202044?style=for-the-badge&logo=linux&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Git-202044?style=for-the-badge&logo=git&logoColor=F05032" />
-
-</div>
+![Arduino](https://img.shields.io/badge/Arduino-120C06?style=flat-square&logo=arduino&logoColor=F28C28)
+![ESP32](https://img.shields.io/badge/ESP32-120C06?style=flat-square&logo=espressif&logoColor=F28C28)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-120C06?style=flat-square&logo=raspberrypi&logoColor=F28C28)
+![Linux](https://img.shields.io/badge/Linux-120C06?style=flat-square&logo=linux&logoColor=F28C28)
+![Git](https://img.shields.io/badge/Git-120C06?style=flat-square&logo=git&logoColor=F28C28)
 
 ---
 
-<h2 align="center">🏁 NEXT LEVEL</h2>
+## CONTINUE?
 
-Currently interested in research and engineering opportunities around **robot learning, autonomous systems, multi-agent robotics, and intelligent manipulation**.
-
-If you're building robots, running a research lab, or experimenting with ideas that belong somewhere between code and the physical world — let's connect.
+I am looking for research and engineering opportunities in robot learning, autonomous systems, multi-agent robotics, and intelligent manipulation. If you run a lab, lead a robotics team, or have a problem that sits between code and the physical world, I would like to hear about it.
 
 <div align="center">
 
-[**LINKEDIN**](https://www.linkedin.com/in/ayush-likhar-2a067a273)　◈　[**GITHUB**](https://github.com/ayulikhar)　◈　[**EMAIL**](mailto:ayulikhar@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:16A085,50:24245A,100:10102B&height=90&section=footer&text=GAME%20ON&fontSize=25&fontColor=F8F7FF" width="100%" />
-
-<sub>INSERT COIN • BUILD SOMETHING THAT MOVES</sub>
+[**LinkedIn**](https://www.linkedin.com/in/ayush-likhar-2a067a273) &nbsp;|&nbsp; [**GitHub**](https://github.com/ayulikhar) &nbsp;|&nbsp; [**Email**](mailto:ayulikhar@gmail.com)
 
 </div>
